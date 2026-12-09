@@ -14,14 +14,14 @@ A library for reading JMA (Japan Meteorological Agency) XML messages with type s
 - [`jmaxml-wasm`](./jmaxml-wasm/) - JavaScript (WebAssembly)
     - Rust実装を利用し、XMLをパースしてJavaScriptオブジェクトに変換します。
 - [`jmaxml-json-types`](./jmaxml-json-types/) - TypeScript (型宣言)
-    - シリアライズされた JSON のためのの型宣言です。
+    - シリアライズされた JSON のための型宣言です。
 - [`assets`](./assets/) - テスト用サンプルXMLとJSONを管理します。
     - `cargo run generate_samples`
 
 おまけ（メンテナンスしていません）：
 
-- [`jmaxml-go`](./jmaxml-go/) - Go
-- [`jmaxml-py`](./jmaxml-py/) - Python
+- [`jmaxml-go`](./deprecated/jmaxml-go/) - Go
+- [`jmaxml-py`](./deprecated/jmaxml-py/) - Python
 
 ## Development
 
